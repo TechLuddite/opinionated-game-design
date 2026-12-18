@@ -1,0 +1,18 @@
+{
+  "accessibility": "Accessibility",
+  "ai": "Companion and opponent behaviour",
+  "combat": "Combat",
+  "controls": "Controls",
+  "economy": "Economy",
+  "exploration": "Exploration and traversal",
+  "feedback": "Player feedback",
+  "multiplayer": "Multiplayer",
+  "narrative": "Narrative choices",
+  "pacing": "Pacing",
+  "progression": "Progression",
+  "puzzles": "Puzzles",
+  "simulation": "Simulation",
+  "stealth": "Stealth and perception",
+  "tactics": "Tactics",
+  "testing": "Testing"
+}

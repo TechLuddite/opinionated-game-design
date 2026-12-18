@@ -1,0 +1,240 @@
+id,name,reference_type,tag,chapter,caption_cue
+N001,Chrono Trigger,title reference,jrpg,C01,00:01:53
+N002,The Witcher 3,title reference,arpg,C01,00:01:53
+N003,Clair Obscur: Expedition 33,title reference,jrpg,C01,00:01:53
+N004,Skee-Ball,physical arcade,arcade,C02,00:04:12
+N005,Drive Mobile,physical arcade,arcade,C02,00:04:33
+N006,Grand Prix,physical arcade,arcade,C02,00:04:41
+N007,Grand Theft Auto,series or group,open,C02,00:05:44
+N008,Need for Speed,series or group,race,C02,00:06:54
+N009,Colin McRae,series or group,race,C02,00:06:54
+N010,Gran Turismo,series or group,simrace,C02,00:07:38
+N011,Assetto Corsa,title reference,simrace,C02,00:07:38
+N012,Project CARS,title reference,simrace,C02,00:07:38
+N013,Road Rash,title reference,car,C02,00:07:52
+N014,Destruction Derby,title reference,car,C02,00:07:52
+N015,Project Gotham Racing,series or group,race,C02,00:08:24
+N016,Midnight Club,series or group,race,C02,00:08:24
+N017,Sonic Spinball,title reference,pin,C03,00:09:06
+N018,Pokémon Pinball,title reference,pin,C03,00:09:12
+N019,Mad Dog McCree,title reference,gun,C04,00:10:06
+N020,Virtua Cop,title reference,gun,C04,00:10:11
+N021,NBA 2K,series or group,basket,C05,00:12:57
+N022,Tiger Woods,series or group,golf,C05,00:13:03
+N023,Mario Golf,title reference,golf,C05,00:13:03
+N024,Tecmo Bowl,title reference,football,C05,00:13:07
+N025,Madden NFL,series or group,football,C05,00:13:07
+N026,FIFA,series or group,soccer,C05,00:13:12
+N027,Pro Evo,series or group,soccer,C05,00:13:12
+N028,720°,title reference,skate,C05,00:13:46
+N029,California Games,title reference,skate,C05,00:13:46
+N030,Skate or Die,title reference,skate,C05,00:13:46
+N031,Tony Hawk’s Pro Skater,title reference,skate,C05,00:13:51
+N032,Skate,title reference,skate,C05,00:13:51
+N033,Cool Boarders,title reference,snow,C05,00:14:00
+N034,Snowboard Kids,title reference,snow,C05,00:14:05
+N035,1080° Snowboarding,title reference,snow,C05,00:14:05
+N036,SSX,title reference,snow,C05,00:14:05
+N037,Whac-A-Mole,physical arcade,arcade,C06,00:16:10
+N038,Snake,title reference,snake,C06,00:18:35
+N039,Mario Party,series or group,party,C06,00:19:33
+N040,Sonic Shuffle,title reference,party,C06,00:19:33
+N041,Bishi Bashi Special,title reference,party,C06,00:19:37
+N042,WarioWare,series or group,party,C06,00:19:37
+N043,UFO 50,title reference,party,C06,00:19:37
+N044,Spacewar!,title reference,dogfight,C07,00:20:44
+N045,Star Fox,title reference,rail,C07,00:23:10
+N046,DoDonPachi,title reference,hell,C07,00:24:29
+N047,Touhou,series or group,hell,C07,00:24:29
+N048,Furi,title reference,hell,C07,00:24:34
+N049,Returnal,title reference,hell,C07,00:24:34
+N050,Shinobi,title reference,pl,C09,00:30:13
+N051,Kirby 64,title reference,pl,C09,00:32:37
+N052,Sonic Adventure 2,title reference,pl3,C09,00:32:37
+N053,Rayman,series or group,pl,C09,00:33:07
+N054,Nine Sols,title reference,mv,C09,00:34:32
+N055,Blasphemous,title reference,mv,C09,00:34:32
+N056,Power Stone,title reference,arenafight,C11,00:40:50
+N057,Super Smash Bros.,title reference,platformfight,C11,00:40:56
+N058,Astral Chain,title reference,style,C12,00:43:18
+N059,Maze War,title reference,fps,C15,00:49:27
+N060,Tail Gunner,title reference,rail,C15,00:49:27
+N061,Unreal Tournament,title reference,arenaFPS,C15,00:51:23
+N062,Fade to Black,title reference,tps,C15,00:53:03
+N063,MDK,title reference,tps,C15,00:53:03
+N064,Max Payne,title reference,tps,C15,00:53:10
+N065,Ratchet & Clank,title reference,tps,C15,00:53:10
+N066,Uncharted: Drake’s Fortune,title reference,tps,C15,00:53:18
+N067,SWAT,series or group,tactical,C15,00:53:29
+N068,Ghost Recon,series or group,tactical,C15,00:53:29
+N069,Rainbow Six,series or group,tactical,C15,00:53:29
+N070,Deus Ex,title reference,immersive,C15,00:53:35
+N071,Dishonored,title reference,immersive,C15,00:53:35
+N072,Prey,title reference,immersive,C15,00:53:35
+N073,DJ Hero,title reference,rhythm,C16,00:55:49
+N074,Band Hero,title reference,rhythm,C16,00:55:49
+N075,Rock Band,series or group,rhythm,C16,00:55:53
+N076,Beat Saber,title reference,rhythm,C16,00:56:18
+N077,Thumper,title reference,rhythm,C16,00:56:18
+N078,Just Dance,title reference,rhythm,C16,00:56:18
+N079,Door Door,title reference,puzzlepl,C18,01:00:40
+N080,Solomon’s Key,title reference,puzzlepl,C18,01:00:45
+N081,The Lost Vikings,title reference,puzzlepl,C18,01:00:45
+N082,Puzzle Bobble,title reference,match,C18,01:02:19
+N083,Pokémon Tetris,title reference,fall,C18,01:02:23
+N084,Kriegsspiel,tabletop or abstract,board,C19,01:02:59
+N085,Risk,tabletop or abstract,board,C19,01:02:59
+N086,Othello,tabletop or abstract,board,C19,01:03:21
+N087,Chess,tabletop or abstract,board,C19,01:02:59
+N088,Hearthstone,title reference,card,C19,01:03:34
+N089,Marvel Snap,title reference,card,C19,01:03:38
+N090,Yu-Gi-Oh!,series or group,card,C19,01:03:38
+N091,Empire,title reference,tbs,C19,01:03:52
+N092,Defender of the Crown,title reference,tbs,C19,01:04:34
+N093,Master of Orion,title reference,fourx,C19,01:05:35
+N094,Stellaris,title reference,fourx,C19,01:05:35
+N095,Humankind,title reference,fourx,C19,01:05:35
+N096,Advance Wars,title reference,tbs,C19,01:05:39
+N097,Total War,series or group,tbs,C19,01:05:45
+N098,The Ancient Art of War,title reference,rts,C20,01:08:14
+N099,Herzog Zwei,title reference,rts,C20,01:08:14
+N100,Age of Empires,series or group,rts,C20,01:08:24
+N101,StarCraft,title reference,rts,C20,01:08:24
+N102,Rise of Nations,title reference,rts,C20,01:08:24
+N103,Ogre Battle,title reference,rtt,C20,01:08:59
+N104,Commandos,title reference,rtt,C20,01:08:59
+N105,Bloons TD,title reference,tower,C20,01:09:54
+N106,Kingdom Rush,title reference,tower,C20,01:09:59
+N107,Thronefall,title reference,tower,C20,01:09:59
+N108,Aeon of Strife,mod or mode,moba,C20,01:10:08
+N109,Defense of the Ancients,mod or mode,moba,C20,01:10:08
+N110,League of Legends,title reference,moba,C20,01:10:26
+N111,Dota 2,title reference,moba,C20,01:10:26
+N112,Heroes of the Storm,title reference,moba,C20,01:10:26
+N113,Legion TD,mod or mode,auto,C20,01:10:31
+N114,Teamfight Tactics,title reference,auto,C20,01:10:37
+N115,Dota Underlords,title reference,auto,C20,01:10:41
+N116,Super Auto Pets,title reference,auto,C20,01:10:41
+N117,Clash Royale,title reference,tower,C20,01:10:44
+N118,Team Fortress,mod or mode,hero,C20,01:10:49
+N119,PUBG,title reference,royale,C20,01:10:54
+N120,Arma 2,title reference,tactical,C20,01:10:58
+N121,Dungeon Keeper,title reference,god,C20,01:11:31
+N122,ActRaiser,title reference,god,C20,01:11:33
+N123,Spore,title reference,god,C20,01:11:33
+N124,The Sumerian Game,title reference,management,C21,01:12:12
+N125,Theme Park,title reference,park,C21,01:14:14
+N126,Theme Hospital,title reference,management,C21,01:14:17
+N127,Anno,series or group,city,C21,01:14:19
+N128,Pharaoh,title reference,city,C21,01:14:40
+N129,Tropico,title reference,city,C21,01:14:40
+N130,The Settlers,title reference,city,C21,01:14:52
+N131,Stronghold,title reference,city,C21,01:14:52
+N132,Townscaper,title reference,city,C21,01:14:57
+N133,Zoo Tycoon,title reference,park,C21,01:15:04
+N134,Planet Coaster,title reference,park,C21,01:15:04
+N135,Jurassic World Evolution,title reference,park,C21,01:15:04
+N136,Satisfactory,title reference,factory,C21,01:15:19
+N137,Hay Day,title reference,farm,C21,01:15:31
+N138,Coral Island,title reference,farm,C21,01:15:40
+N139,Fields of Mistria,title reference,farm,C21,01:15:40
+N140,Conway’s Game of Life,title reference,life,C22,01:16:17
+N141,SimAnt,title reference,life,C22,01:16:35
+N142,Viva Piñata,title reference,life,C22,01:17:30
+N143,Tomodachi Life,title reference,life,C22,01:17:30
+N144,Tamagotchi,title reference,pet,C22,01:17:44
+N145,"Hey You, Pikachu!",title reference,pet,C22,01:17:44
+N146,Goat Simulator,title reference,creature,C24,01:19:59
+N147,Flight Simulator,title reference,flight,C25,01:20:20
+N148,Pilotwings,title reference,flight,C25,01:20:25
+N149,Microsoft Flight Simulator,series or group,flight,C25,01:20:25
+N150,F-16 Fighting Falcon,title reference,air,C25,01:20:55
+N151,Raid over Moscow,title reference,air,C25,01:20:55
+N152,Skyfox,title reference,air,C25,01:20:55
+N153,Ace Combat,series or group,air,C25,01:21:01
+N154,War Thunder,title reference,air,C25,01:21:06
+N155,Elite,title reference,spaceflight,C25,01:21:15
+N156,Star Wars,series or group,spaceflight,C25,01:21:15
+N157,MudRunner,title reference,truck,C25,01:21:29
+N158,My Summer Car,title reference,truck,C25,01:21:29
+N159,Dungeons & Dragons,tabletop or abstract,tabletop,C14,00:48:36
+N160,Planescape: Torment,title reference,crpg,C26,01:23:45
+N161,Star Wars: Knights of the Old Republic,title reference,crpg,C26,01:23:50
+N162,Grandia,title reference,jrpg,C27,01:25:13
+N163,Pokémon,series or group,monster,C27,01:25:13
+N164,Persona,series or group,jrpg,C27,01:25:13
+N165,Ys,series or group,arpg,C28,01:26:45
+N166,Secret of Mana,title reference,arpg,C28,01:26:45
+N167,Shenmue,title reference,arpg,C28,01:26:45
+N168,Vagrant Story,title reference,arpg,C28,01:26:50
+N169,Kingdom Hearts,title reference,arpg,C28,01:26:50
+N170,Demon’s Souls,title reference,souls,C28,01:26:52
+N171,The Elder Scrolls,series or group,arpg,C28,01:27:21
+N172,Gothic,title reference,arpg,C28,01:28:44
+N173,Fable,title reference,arpg,C28,01:28:44
+N174,Mass Effect,title reference,arpg,C28,01:28:44
+N175,Kingdom Come: Deliverance,title reference,arpg,C28,01:29:27
+N176,Monster Hunter: World,title reference,arpg,C28,01:29:27
+N177,Ultima Online,title reference,mmo,C28,01:29:52
+N178,EverQuest,title reference,mmo,C28,01:29:52
+N179,Asheron’s Call,title reference,mmo,C28,01:29:56
+N180,Fire Emblem,series or group,trpg,C28,01:30:20
+N181,Mega Man Battle Network,title reference,trpg,C28,01:30:20
+N182,Valkyria Chronicles,title reference,trpg,C28,01:30:23
+N183,Final Fantasy Tactics,title reference,trpg,C28,01:30:23
+N184,Shin Megami Tensei,series or group,monster,C28,01:30:40
+N185,Dragon Quest Monsters,title reference,monster,C28,01:30:43
+N186,Adventureland,title reference,text,C29,01:32:11
+N187,The Hitchhiker’s Guide to the Galaxy,title reference,text,C29,01:32:11
+N188,King’s Quest,title reference,graphic,C29,01:32:56
+N189,Space Quest,title reference,graphic,C29,01:33:00
+N190,Leisure Suit Larry,series or group,graphic,C29,01:33:00
+N191,Famicom Detective Club,series or group,graphic,C30,01:35:15
+N192,Ace Attorney,series or group,graphic,C30,01:35:20
+N193,Policenauts,title reference,graphic,C30,01:35:20
+N194,Monster Prom,title reference,dating,C30,01:36:54
+N195,Date Everything!,title reference,dating,C30,01:36:54
+N196,Sam & Max,series or group,click,C31,01:38:28
+N197,The Wolf Among Us,title reference,drama,C31,01:39:12
+N198,Game of Thrones,title reference,drama,C31,01:39:12
+N199,Beyond: Two Souls,title reference,drama,C31,01:39:17
+N200,Detroit: Become Human,title reference,drama,C31,01:39:17
+N201,Dispatch,title reference,drama,C31,01:39:22
+N202,Half-Life 2,title reference,fps,C32,01:39:48
+N203,Gone Home,title reference,walk,C32,01:40:27
+N204,The Vanishing of Ethan Carter,title reference,walk,C32,01:40:27
+N205,Mafia,title reference,open,C33,01:44:53
+N206,Splinter Cell,title reference,stealth,C33,01:44:53
+N207,Metal Gear,title reference,stealth,C33,01:46:00
+N208,Assassin’s Creed,series or group,open,C33,01:45:49
+N209,Far Cry,series or group,open,C33,01:46:20
+N210,Uncharted,series or group,aa,C33,01:45:44
+N211,Bookworm,title reference,word,C35,01:53:29
+N212,Human: Fall Flat,title reference,physics,C35,01:55:28
+N213,Infinifactory,title reference,automation,C35,01:55:39
+N214,Limbo,title reference,puzzlepl,C35,01:56:16
+N215,Thimbleweed Park,title reference,click,C35,01:56:43
+N216,Silent Hill,title reference,survhorror,C36,01:59:02
+N217,Dino Crisis,title reference,survhorror,C36,01:59:02
+N218,Fatal Frame,title reference,survhorror,C36,01:59:02
+N219,Penumbra: Black Plague,title reference,horror,C36,01:59:25
+N220,Slender: The Eight Pages,title reference,horror,C36,01:59:45
+N221,Visage,title reference,horror,C36,01:59:49
+N222,Outlast,title reference,horror,C36,01:59:49
+N223,Angband,title reference,rogue,C37,02:02:21
+N224,Mystery Dungeon,series or group,rogue,C37,02:02:38
+N225,Eternal Daughter,title reference,mv,C37,02:03:10
+N226,Ascension,tabletop or abstract,deckbase,C37,02:04:31
+N227,Cow Clicker,title reference,clicker,C38,02:06:16
+N228,LittleBigPlanet,series or group,creation,C39,02:08:04
+N229,Pinball Construction Set,title reference,creation,C39,02:08:14
+N230,Super Mario Maker,title reference,creation,C39,02:08:14
+N231,Dreams,title reference,creation,C39,02:08:14
+N232,Prop Hunt,mod or mode,social,C39,02:08:55
+N233,Tiny Glade,title reference,build,C39,02:10:01
+N234,S.T.A.L.K.E.R.,series or group,surv,C40,02:10:31
+N235,The Oregon Trail,title reference,surv,C40,02:10:34
+N236,Raft,title reference,surv,C40,02:10:39
+N237,Lethal Company,title reference,friends,C42,02:13:31
+N238,R.E.P.O.,title reference,friends,C42,02:13:31
+N239,Buzz,series or group,quiz,C43,02:15:23

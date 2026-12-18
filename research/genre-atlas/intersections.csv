@@ -1,0 +1,290 @@
+tag_a,tag_b,label_a,label_b,relationship,count,game_ids
+belt,coop,Belt-scrolling brawler,Cooperative play,cross-tag,7,G181|G182|G183|G184|G185|G190|G477
+crpg,dungeon,Computer RPG,Dungeon crawler,cross-tag,7,G375|G376|G377|G379|G381|G385|G397
+pl,run,Platformer,Run and gun,cross-tag,7,G135|G137|G146|G220|G227|G264|G520
+pl,slash,Platformer,Hack and slash,cross-tag,7,G141|G145|G201|G202|G211|G461|G563
+arpg,open,Action RPG,Open world,cross-tag,5,G395|G398|G402|G407|G461
+combatpl,pl,Combat platformer,Platformer,nested,5,G137|G141|G142|G143|G225
+dungeon,rogue,Dungeon crawler,Roguelike,cross-tag,5,G378|G509|G510|G511|G512
+dungeon,traditional,Dungeon crawler,Traditional roguelike,cross-tag,5,G378|G509|G510|G511|G512
+maze,mazeshot,Maze,Maze shooter,cross-tag,5,G235|G240|G241|G242|G243
+rogue,traditional,Roguelike,Traditional roguelike,nested,5,G378|G509|G510|G511|G512
+run,top,Run and gun,Top-down shooter,cross-tag,5,G215|G216|G217|G218|G221
+craft,surv,Crafting,Survival,nested,4,G008|G537|G543|G544
+deck,rogue,Deckbuilding roguelike,Roguelike,nested,4,G009|G523|G524|G525
+jrpg,turnrpg,Japanese RPG,Turn-based RPG,cross-tag,4,G386|G388|G389|G406
+maze,top,Maze,Top-down shooter,cross-tag,4,G235|G240|G241|G243
+mazeshot,top,Maze shooter,Top-down shooter,nested,4,G235|G240|G241|G243
+mv,pl,Metroidvania,Platformer,cross-tag,4,G038|G164|G224|G563
+pl,pr,Platformer,Precision platformer,nested,4,G004|G161|G514|G550
+aa,slash,Action adventure,Hack and slash,cross-tag,3,G007|G549|G563
+aa,stealth,Action adventure,Stealth,cross-tag,3,G239|G457|G462
+block,fall,Block puzzle,Falling blocks,cross-tag,3,G292|G293|G294
+car,race,Vehicular combat,Racing,cross-tag,3,G025|G029|G031
+coop,maze,Cooperative play,Maze,cross-tag,3,G118|G242|G243
+coop,run,Cooperative play,Run and gun,cross-tag,3,G219|G226|G229
+coop,top,Cooperative play,Top-down shooter,cross-tag,3,G243|G244|G246
+cozy,daily,Cozy,Life simulator,cross-tag,3,G349|G367|G368
+detective,graphic,Deduction,Graphic adventure,cross-tag,3,G419|G420|G423
+dungeon,realrpg,Dungeon crawler,Real-time RPG,cross-tag,3,G321|G382|G399
+open,race,Open world,Racing,cross-tag,3,G031|G034|G458
+pl,rogue,Platformer,Roguelike,cross-tag,3,G514|G520|G550
+pl,scrolling,Platformer,Scrolling platformer,nested,3,G002|G135|G136
+rogue,twin,Roguelike,Twin-stick shooter,cross-tag,3,G515|G519|G521
+sand,surv,Sandbox,Survival,cross-tag,3,G008|G537|G542
+aa,open,Action adventure,Open world,cross-tag,2,G458|G469
+aa,pl,Action adventure,Platformer,cross-tag,2,G460|G563
+aa,puzzle,Action adventure,Puzzle,cross-tag,2,G451|G559
+aa,tps,Action adventure,Third-person shooter,cross-tag,2,G458|G460
+adventure,knowledge,Adventure,Knowledge-gated exploration or Metroidbrainia,cross-tag,2,G495|G496
+arpg,dungeon,Action RPG,Dungeon crawler,cross-tag,2,G394|G399
+arpg,mv,Action RPG,Metroidvania,cross-tag,2,G165|G166
+arpg,realrpg,Action RPG,Real-time RPG,cross-tag,2,G399|G400
+beat,coop,Beat ’em up,Cooperative play,cross-tag,2,G006|G077
+car,fps,Vehicular combat,First-person shooter,cross-tag,2,G248|G249
+casual,match,Casual puzzle,Tile matching,cross-tag,2,G473|G483
+coop,mazeshot,Cooperative play,Maze shooter,cross-tag,2,G242|G243
+coop,twin,Cooperative play,Twin-stick shooter,cross-tag,2,G237|G246
+cozy,farm,Cozy,Farm management,cross-tag,2,G349|G367
+cozy,farmlife,Cozy,Farm life simulator,cross-tag,2,G349|G367
+cozy,narrative,Cozy,Narrative game,cross-tag,2,G552|G554
+cozy,tidy,Cozy,"Tidying, sorting or arrange ’em up",cross-tag,2,G463|G552
+craft,sand,Crafting,Sandbox,cross-tag,2,G008|G537
+daily,farm,Life simulator,Farm management,cross-tag,2,G349|G367
+daily,farmlife,Life simulator,Farm life simulator,nested,2,G349|G367
+detective,vn,Deduction,Visual novel,cross-tag,2,G424|G429
+econ,management,Economic simulation,Management simulation,nested,2,G309|G350
+farm,farmlife,Farm management,Farm life simulator,cross-tag,2,G349|G367
+fourx,tbs,4X,Turn-based strategy,cross-tag,2,G311|G320
+knowledge,puzzle,Knowledge-gated exploration or Metroidbrainia,Puzzle,nested,2,G496|G559
+lite,pl,Roguelite,Platformer,cross-tag,2,G518|G527
+pl,purepl,Platformer,Traversal-focused platformer,nested,2,G003|G148
+pl,puzzle,Platformer,Puzzle,cross-tag,2,G123|G124
+pl,puzzlepl,Platformer,Puzzle platformer,cross-tag,2,G291|G476
+pr,rogue,Precision platformer,Roguelike,cross-tag,2,G514|G550
+puzzle,tactics,Puzzle,Turn-based tactics,cross-tag,2,G316|G319
+rogue,run,Roguelike,Run and gun,cross-tag,2,G517|G520
+slash,style,Hack and slash,Character action or stylish action,nested,2,G007|G280
+survhorror,tps,Survival horror,Third-person shooter,cross-tag,2,G266|G506
+tactics,tbs,Turn-based tactics,Turn-based strategy,nested,2,G314|G316
+tbs,war,Turn-based strategy,Wargame,cross-tag,2,G306|G308
+top,twin,Top-down shooter,Twin-stick shooter,nested,2,G246|G519
+aa,beat,Action adventure,Beat ’em up,cross-tag,1,G458
+aa,cin,Action adventure,Cinematic platformer,cross-tag,1,G456
+aa,fps,Action adventure,First-person shooter,cross-tag,1,G259
+aa,horror,Action adventure,Horror,cross-tag,1,G500
+aa,job,Action adventure,Job simulator,cross-tag,1,G458
+aa,knowledge,Action adventure,Knowledge-gated exploration or Metroidbrainia,cross-tag,1,G559
+aa,maze,Action adventure,Maze,cross-tag,1,G239
+aa,mv,Action adventure,Metroidvania,nested,1,G563
+aa,narrative,Action adventure,Narrative game,cross-tag,1,G432
+aa,race,Action adventure,Racing,cross-tag,1,G458
+aa,style,Action adventure,Character action or stylish action,cross-tag,1,G007
+action,coop,Action,Cooperative play,cross-tag,1,G118
+action,maze,Action,Maze,nested,1,G118
+action,puzzle,Action,Puzzle,cross-tag,1,G068
+action,sim,Action,Simulation,cross-tag,1,G066
+action,skate,Action,Skateboarding,cross-tag,1,G082
+action,timing,Action,Timing game,nested,1,G064
+action,tower,Action,Tower defence,cross-tag,1,G330
+adventure,detective,Adventure,Deduction,cross-tag,1,G424
+adventure,puzzle,Adventure,Puzzle,cross-tag,1,G496
+adventure,rogue,Adventure,Roguelike,cross-tag,1,G495
+adventure,vn,Adventure,Visual novel,nested,1,G424
+arena,coop,Single-screen platformer,Cooperative play,cross-tag,1,G131
+arena,run,Single-screen platformer,Run and gun,cross-tag,1,G132
+arenaFPS,fps,Arena shooter,First-person shooter,nested,1,G260
+arpg,beat,Action RPG,Beat ’em up,cross-tag,1,G188
+arpg,belt,Action RPG,Belt-scrolling brawler,cross-tag,1,G189
+arpg,horde,Action RPG,Large-scale horde combat,cross-tag,1,G206
+arpg,maze,Action RPG,Maze,cross-tag,1,G392
+arpg,pl,Action RPG,Platformer,cross-tag,1,G461
+arpg,rts,Action RPG,Real-time strategy,cross-tag,1,G332
+arpg,slash,Action RPG,Hack and slash,cross-tag,1,G461
+arpg,souls,Action RPG,Soulslike,nested,1,G396
+arpg,stealth,Action RPG,Stealth,cross-tag,1,G461
+automation,factory,Automation puzzle,Factory management,cross-tag,1,G348
+backfight,fight,Behind-the-back fighter,Fighting,nested,1,G197
+balloon,flight,Balloon simulator,Flight simulator,nested,1,G370
+beat,job,Beat ’em up,Job simulator,cross-tag,1,G458
+beat,open,Beat ’em up,Open world,cross-tag,1,G458
+beat,pl,Beat ’em up,Platformer,cross-tag,1,G147
+beat,race,Beat ’em up,Racing,cross-tag,1,G458
+beat,tps,Beat ’em up,Third-person shooter,cross-tag,1,G458
+belt,slash,Belt-scrolling brawler,Hack and slash,cross-tag,1,G203
+block,royale,Block puzzle,Battle royale,cross-tag,1,G293
+boomer,fps,Retro or boomer shooter,First-person shooter,nested,1,G252
+brick,pin,Block breaker,Pinball,cross-tag,1,G060
+brick,rogue,Block breaker,Roguelike,cross-tag,1,G062
+brick,timing,Block breaker,Timing game,cross-tag,1,G058
+build,city,Construction,City building,cross-tag,1,G346
+build,craft,Construction,Crafting,cross-tag,1,G008
+build,job,Construction,Job simulator,cross-tag,1,G366
+build,life,Construction,Life simulation,cross-tag,1,G356
+build,management,Construction,Management simulation,cross-tag,1,G356
+build,puzzle,Construction,Puzzle,cross-tag,1,G346
+build,royale,Construction,Battle royale,cross-tag,1,G270
+build,sand,Construction,Sandbox,nested,1,G008
+build,surv,Construction,Survival,cross-tag,1,G008
+build,tps,Construction,Third-person shooter,cross-tag,1,G270
+car,open,Vehicular combat,Open world,cross-tag,1,G031
+car,surv,Vehicular combat,Survival,cross-tag,1,G547
+car,vehicle,Vehicular combat,Vehicle simulator,cross-tag,1,G547
+card,casual,Card game,Casual puzzle,cross-tag,1,G475
+card,deck,Card game,Deckbuilding roguelike,cross-tag,1,G009
+card,management,Card game,Management simulation,cross-tag,1,G508
+card,poker,Card game,Poker,cross-tag,1,G009
+card,rogue,Card game,Roguelike,cross-tag,1,G009
+card,strategy,Card game,Strategy,nested,1,G508
+casual,pin,Casual puzzle,Pinball,cross-tag,1,G474
+casual,puzzle,Casual puzzle,Puzzle,nested,1,G474
+chase,race,Pursuit,Racing,nested,1,G024
+cin,fight,Cinematic platformer,Fighting,cross-tag,1,G171
+city,colony,City building,Colony management,cross-tag,1,G342
+city,management,City building,Management simulation,nested,1,G342
+city,puzzle,City building,Puzzle,cross-tag,1,G346
+click,knowledge,Point-and-click adventure,Knowledge-gated exploration or Metroidbrainia,cross-tag,1,G417
+click,puzzle,Point-and-click adventure,Puzzle,cross-tag,1,G415
+colony,management,Colony management,Management simulation,nested,1,G342
+combatpl,run,Combat platformer,Run and gun,cross-tag,1,G137
+combatpl,slash,Combat platformer,Hack and slash,cross-tag,1,G141
+coop,coophorror,Cooperative play,Cooperative horror,cross-tag,1,G557
+coop,friends,Cooperative play,Social hangout co-op or friendslop,cross-tag,1,G558
+coop,gun,Cooperative play,Light gun shooter,cross-tag,1,G040
+coop,hangout,Cooperative play,Hangout game,cross-tag,1,G558
+coop,horror,Cooperative play,Horror,cross-tag,1,G557
+coop,multi,Cooperative play,Multiplayer,nested,1,G557
+coop,pl,Cooperative play,Platformer,cross-tag,1,G160
+coop,rhythm,Cooperative play,Rhythm,cross-tag,1,G277
+coophorror,horror,Cooperative horror,Horror,nested,1,G557
+coophorror,multi,Cooperative horror,Multiplayer,cross-tag,1,G557
+cozy,detective,Cozy,Deduction,cross-tag,1,G553
+cozy,job,Cozy,Job simulator,cross-tag,1,G359
+cozy,open,Cozy,Open world,cross-tag,1,G555
+craft,open,Crafting,Open world,cross-tag,1,G544
+creation,pl,Game creation system,Platformer,cross-tag,1,G536
+crpg,realrpg,Computer RPG,Real-time RPG,cross-tag,1,G387
+crpg,tactics,Computer RPG,Turn-based tactics,cross-tag,1,G384
+crpg,turnrpg,Computer RPG,Turn-based RPG,cross-tag,1,G379
+deck,deckbase,Deckbuilding roguelike,Deckbuilding,cross-tag,1,G523
+deck,poker,Deckbuilding roguelike,Poker,cross-tag,1,G009
+deck,tactics,Deckbuilding roguelike,Turn-based tactics,cross-tag,1,G523
+deck,word,Deckbuilding roguelike,Word game,cross-tag,1,G525
+deckbase,rogue,Deckbuilding,Roguelike,cross-tag,1,G523
+deckbase,tactics,Deckbuilding,Turn-based tactics,cross-tag,1,G523
+defenseless,horror,Combat-free horror,Horror,nested,1,G507
+defenseless,stealth,Combat-free horror,Stealth,cross-tag,1,G507
+detective,fmv,Deduction,Full-motion video,cross-tag,1,G561
+detective,knowledge,Deduction,Knowledge-gated exploration or Metroidbrainia,cross-tag,1,G494
+detective,narrative,Deduction,Narrative game,cross-tag,1,G445
+detective,text,Deduction,Text adventure or interactive fiction,cross-tag,1,G418
+dodge,maze,Avoidance,Maze,cross-tag,1,G005
+dodge,race,Avoidance,Racing,cross-tag,1,G010
+dodge,space,Avoidance,Space shooter,cross-tag,1,G010
+drama,job,Interactive drama,Job simulator,cross-tag,1,G365
+dungeon,turnrpg,Dungeon crawler,Turn-based RPG,cross-tag,1,G379
+exercise,rpg,Exercise,Role-playing,cross-tag,1,G560
+fall,royale,Falling blocks,Battle royale,cross-tag,1,G293
+farm,idle,Farm management,Idle,cross-tag,1,G529
+fence,fight,Fencing,Fighting,nested,1,G198
+fight,pl,Fighting,Platformer,cross-tag,1,G174
+fixed,shmup,Fixed shooter,Shoot ’em up,nested,1,G080
+fixedlane,shmup,Tube shooter,Shoot ’em up,nested,1,G096
+fps,immersive,First-person shooter,Immersive simulation,cross-tag,1,G269
+fps,mv,First-person shooter,Metroidvania,cross-tag,1,G471
+fps,open,First-person shooter,Open world,cross-tag,1,G272
+fps,rhythm,First-person shooter,Rhythm,cross-tag,1,G279
+fps,rpg,First-person shooter,Role-playing,cross-tag,1,G269
+fps,stealth,First-person shooter,Stealth,cross-tag,1,G258
+friends,hangout,Social hangout co-op or friendslop,Hangout game,cross-tag,1,G558
+gallery,graphic,Shooting gallery,Graphic adventure,cross-tag,1,G425
+gallery,run,Shooting gallery,Run and gun,cross-tag,1,G046
+gun,horror,Light gun shooter,Horror,cross-tag,1,G502
+gun,rail,Light gun shooter,Rail shooter,cross-tag,1,G044
+heaven,rogue,Bullet heaven,Roguelike,nested,1,G526
+hell,rogue,Bullet hell,Roguelike,cross-tag,1,G521
+hell,run,Bullet hell,Run and gun,cross-tag,1,G230
+hell,twin,Bullet hell,Twin-stick shooter,cross-tag,1,G521
+horror,management,Horror,Management simulation,cross-tag,1,G464
+horror,maze,Horror,Maze,cross-tag,1,G499
+horror,multi,Horror,Multiplayer,cross-tag,1,G557
+horror,stealth,Horror,Stealth,cross-tag,1,G507
+horror,survhorror,Horror,Survival horror,nested,1,G266
+horror,tps,Horror,Third-person shooter,cross-tag,1,G266
+idle,management,Idle,Management simulation,cross-tag,1,G530
+immersive,rpg,Immersive simulation,Role-playing,cross-tag,1,G269
+iso,pl,Isometric action,Platformer,cross-tag,1,G126
+iso,puzzlepl,Isometric action,Puzzle platformer,cross-tag,1,G455
+job,narrative,Job simulator,Narrative game,cross-tag,1,G360
+job,open,Job simulator,Open world,cross-tag,1,G458
+job,race,Job simulator,Racing,cross-tag,1,G458
+job,tps,Job simulator,Third-person shooter,cross-tag,1,G458
+jrpg,mini,Japanese RPG,Minigame,cross-tag,1,G331
+jrpg,monster,Japanese RPG,Monster taming,cross-tag,1,G406
+jrpg,tower,Japanese RPG,Tower defence,cross-tag,1,G331
+knowledge,mv,Knowledge-gated exploration or Metroidbrainia,Metroidvania,cross-tag,1,G548
+knowledge,rogue,Knowledge-gated exploration or Metroidbrainia,Roguelike,cross-tag,1,G495
+knowledge,spaceflight,Knowledge-gated exploration or Metroidbrainia,Spacecraft simulation,cross-tag,1,G488
+life,management,Life simulation,Management simulation,cross-tag,1,G356
+lite,mv,Roguelite,Metroidvania,cross-tag,1,G522
+management,rogue,Management simulation,Roguelike,cross-tag,1,G516
+management,rtt,Management simulation,Real-time tactics,cross-tag,1,G516
+management,strategy,Management simulation,Strategy,cross-tag,1,G508
+management,tactics,Management simulation,Turn-based tactics,cross-tag,1,G314
+management,tbs,Management simulation,Turn-based strategy,cross-tag,1,G314
+maze,stealth,Maze,Stealth,cross-tag,1,G239
+mini,tower,Minigame,Tower defence,cross-tag,1,G331
+monster,turnrpg,Monster taming,Turn-based RPG,cross-tag,1,G406
+multi,social,Multiplayer,Social deduction,nested,1,G556
+multi,surv,Multiplayer,Survival,cross-tag,1,G546
+mv,pin,Metroidvania,Pinball,cross-tag,1,G038
+mv,slash,Metroidvania,Hack and slash,cross-tag,1,G563
+narrative,puzzle,Narrative game,Puzzle,cross-tag,1,G447
+narrative,rhythm,Narrative game,Rhythm,cross-tag,1,G444
+narrative,text,Narrative game,Text adventure or interactive fiction,cross-tag,1,G410
+narrative,tidy,Narrative game,"Tidying, sorting or arrange ’em up",cross-tag,1,G552
+open,pl,Open world,Platformer,cross-tag,1,G461
+open,sim,Open world,Simulation,cross-tag,1,G466
+open,slash,Open world,Hack and slash,cross-tag,1,G461
+open,stealth,Open world,Stealth,cross-tag,1,G461
+open,surv,Open world,Survival,cross-tag,1,G544
+open,tps,Open world,Third-person shooter,cross-tag,1,G458
+pin,pl,Pinball,Platformer,cross-tag,1,G038
+pin,puzzle,Pinball,Puzzle,cross-tag,1,G474
+pl,pl3,Platformer,3D platformer,nested,1,G156
+pl,shmup,Platformer,Shoot ’em up,cross-tag,1,G134
+pl,stealth,Platformer,Stealth,cross-tag,1,G461
+pl,tps,Platformer,Third-person shooter,cross-tag,1,G460
+poker,rogue,Poker,Roguelike,cross-tag,1,G009
+pong,sport,Pong-style game,Sports,cross-tag,1,G047
+pong,tabletennis,Pong-style game,Table tennis,cross-tag,1,G047
+puzzle,puzzlepl,Puzzle,Puzzle platformer,nested,1,G490
+puzzle,sand,Puzzle,Sandbox,cross-tag,1,G540
+puzzle,tbs,Puzzle,Turn-based strategy,cross-tag,1,G316
+race,space,Racing,Space shooter,cross-tag,1,G010
+race,tps,Racing,Third-person shooter,cross-tag,1,G458
+rail,rhythm,Rail shooter,Rhythm,cross-tag,1,G278
+rail,run,Rail shooter,Run and gun,cross-tag,1,G223
+rhythm,rogue,Rhythm,Roguelike,cross-tag,1,G498
+rhythm,runner,Rhythm,Runner,cross-tag,1,G163
+rhythm,slash,Rhythm,Hack and slash,cross-tag,1,G280
+rhythm,style,Rhythm,Character action or stylish action,cross-tag,1,G280
+rhythm,vn,Rhythm,Visual novel,cross-tag,1,G446
+rogue,rtt,Roguelike,Real-time tactics,cross-tag,1,G516
+rogue,tactics,Roguelike,Turn-based tactics,cross-tag,1,G523
+rogue,top,Roguelike,Top-down shooter,cross-tag,1,G519
+rogue,word,Roguelike,Word game,cross-tag,1,G525
+royale,tps,Battle royale,Third-person shooter,cross-tag,1,G270
+rtt,tbs,Real-time tactics,Turn-based strategy,cross-tag,1,G327
+run,scrolling,Run and gun,Scrolling platformer,cross-tag,1,G135
+sand,simrace,Sandbox,Racing simulation,cross-tag,1,G033
+sand,team,Sandbox,Team competition,cross-tag,1,G539
+ski,sport,Skiing,Sports,nested,1,G057
+slash,stealth,Hack and slash,Stealth,cross-tag,1,G461
+sport,tabletennis,Sports,Table tennis,nested,1,G047
+stealth,tactics,Stealth,Turn-based tactics,cross-tag,1,G317
+stealth,top,Stealth,Top-down shooter,cross-tag,1,G247
+stealth,tps,Stealth,Third-person shooter,cross-tag,1,G150
+surv,vehicle,Survival,Vehicle simulator,cross-tag,1,G547
+tactics,top,Turn-based tactics,Top-down shooter,cross-tag,1,G245
+tactics,war,Turn-based tactics,Wargame,cross-tag,1,G307

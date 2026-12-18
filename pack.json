@@ -1,0 +1,34 @@
+{
+  "pack_id": "opinionated-game-design",
+  "product": "game-design",
+  "display_name": "Opinionated Game Design",
+  "skill_name": "opinionated-game-design",
+  "cli_name": "opinionated-game-design-cli",
+  "env_prefix": "OPINIONATED_GAME_DESIGN",
+  "local_dir_name": "opinionated-game-design",
+  "default_skill": "designs",
+  "description": "Design game mechanics, compare player decisions across genres and plan playtests. Use for prototyping and troubleshooting gameplay.",
+  "invariants": [
+    "Start with the decision the player will make and the alternatives available.",
+    "Distinguish game references from proposed rules and untested hypotheses.",
+    "Keep local playtest observations separate from upstream material."
+  ],
+  "dispatch": [
+    {
+      "task": "Find a prototype by mechanic or game",
+      "command": "{cli} search \"landing\" --source skill"
+    },
+    {
+      "task": "Read a design by ID",
+      "command": "{cli} skill designs B002"
+    },
+    {
+      "task": "Investigate a gameplay symptom",
+      "command": "{cli} search \"jump\" --source corpus"
+    },
+    {
+      "task": "Read a troubleshooting record",
+      "command": "{cli} get corpus:forgive-late-takeoff"
+    }
+  ]
+}

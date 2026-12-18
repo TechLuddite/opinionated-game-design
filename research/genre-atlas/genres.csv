@@ -1,0 +1,201 @@
+tag,label,parent,study_chapter,kind,player_decision,direct_game_ids,mention_ids
+arcade,Arcade precedents,,C02,topic,Perform a readable physical task in a short attempt,,N004|N005|N006|N037
+race,Racing,,C02,topic,Find a faster line without losing control,G010|G011|G012|G014|G015|G016|G017|G018|G019|G020|G022|G023|G024|G025|G029|G031|G032|G034|G458,N008|N009|N015|N016
+kart,Kart racing,race,C02,topic,Trade an ideal line for a boost or pickup,G026|G027,
+simrace,Racing simulation,race,C02,topic,Tune the vehicle to sustain a line under physical limits,G021|G028|G033,N010|N011|N012
+car,Vehicular combat,action,C02,topic,Choose whether to pursue a target or protect a route,G013|G025|G029|G030|G031|G248|G249|G547,N013|N014
+chase,Pursuit,race,C02,analytical subdivision,Trade straight-line speed for a chance to break contact,G024,
+pin,Pinball,action,C03,topic,Recover control of a moving ball before aiming for a target,G035|G036|G037|G038|G060|G474,N017|N018
+gun,Light gun shooter,action,C04,topic,Identify a target before pointing at it,G039|G040|G041|G042|G043|G044|G213|G502,N019|N020
+gallery,Shooting gallery,action,C04,topic,Allocate attention across a fixed field of targets,G045|G046|G425,
+sport,Sports,,C05,topic,Use the audience’s understanding of an existing contest,G047|G057,
+boxing,Boxing,sport,C05,topic,Risk entering punching distance for an opening,G048|G056,
+golf,Golf,sport,C05,topic,Choose a landing point with the next shot in mind,G049,N022|N023
+ski,Skiing,sport,C05,topic,Turn soon enough to reach the next gate,G050|G057,
+ath,Athletics,sport,C05,topic,Convert rhythm or timing into a measured result,G051,
+tennis,Tennis,sport,C05,topic,Place a return that forces a weaker reply,G052,
+basket,Basketball,sport,C05,topic,Create space before taking a shot,G053|G055,N021
+skate,Skateboarding,sport,C05,topic,Select a line that keeps a trick chain alive,G054|G082,N028|N029|N030|N031|N032
+football,American football,sport,C05,topic,Choose a play against an anticipated defence,,N024|N025
+soccer,Association football,sport,C05,topic,Create passing angles away from the ball,,N026|N027
+snow,Snowboarding,sport,C05,topic,Choose speed or air time before a landing,,N033|N034|N035|N036
+baseball,Baseball,sport,C05,topic,Commit to a swing under uncertainty,,
+hockey,Ice hockey,sport,C05,topic,Move possession before the defence closes,,
+bowling,Bowling,sport,C05,topic,Aim for the chain of pin impacts,,
+fishing,Fishing,sport,C05,topic,Maintain tension without losing the catch,,
+dodgeball,Dodgeball,sport,C05,topic,Time a catch instead of evading,,
+skeet,Skeet shooting,sport,C05,topic,Lead a moving target within a short window,,
+volleyball,Volleyball,sport,C05,topic,Set up an attack before running out of touches,,
+action,Action,,C06,topic,Prioritise immediate threats under time pressure,G063|G064|G066|G068|G069|G070|G071|G072|G073|G074|G075|G081|G082|G083|G103|G118|G330,
+brick,Block breaker,action,C06,topic,Shape the next bounce by choosing a contact point,G058|G059|G060|G061|G062|G078,
+dodge,Avoidance,action,C06,analytical subdivision,Move into a gap before it closes,G005|G010|G065|G067|G084|G085,
+snake,Snake,action,C06,topic,Leave a viable route behind a growing obstacle,G079,N038
+party,Party and minigame collections,action,C06,topic,Infer a new rule quickly enough to compete,G086|G087,N039|N040|N041|N042|N043
+shmup,Shoot ’em up,action,C07,topic,Balance firing position against escape space,G080|G096|G134|G341,
+fixed,Fixed shooter,shmup,C07,analytical subdivision,Choose which column to clear first,G080|G089|G090|G091|G092|G093|G094|G108,
+space,Space shooter,shmup,C07,analytical subdivision,Reorient against threats approaching from several directions,G010|G088|G095|G101,
+horiz,Horizontal scrolling shooter,shmup,C07,topic,Make forward clearance while watching the trailing edge,G097|G102|G104|G106,
+vert,Vertical scrolling shooter,shmup,C07,topic,Line up shots without losing lateral escape routes,G099|G214,
+iso,Isometric action,action,C07,lens,Infer height and depth from projected positions,G098|G126|G455,
+rail,Rail shooter,shmup,C07,topic,Aim and evade while the route advances automatically,G044|G100|G223|G278,N045|N060
+hell,Bullet hell,shmup,C07,topic,Read the safe channel inside a projectile pattern,G105|G107|G230|G521,N046|N047|N048|N049
+maze,Maze,action,C08,topic,Manipulate pursuit through route choices at junctions,G005|G109|G110|G111|G112|G113|G114|G115|G116|G117|G118|G235|G239|G240|G241|G242|G243|G391|G392|G499,
+pl,Platformer,action,C09,topic,Commit to a landing with a limited ability to correct it,G001|G002|G003|G004|G038|G119|G120|G121|G122|G123|G124|G125|G126|G127|G128|G133|G134|G135|G136|G137|G138|G139|G140|G141|G142|G143|G144|G145|G146|G147|G148|G156|G157|G158|G159|G160|G161|G164|G168|G174|G201|G202|G211|G220|G224|G225|G227|G264|G291|G460|G461|G476|G514|G518|G520|G527|G536|G550|G563,N050|N051|N053
+arena,Single-screen platformer,pl,C09,analytical subdivision,Control a recurring threat in a bounded space,G129|G130|G131|G132,
+pl3,3D platformer,pl,C09,analytical subdivision,Judge a landing while managing the viewpoint,G151|G152|G153|G154|G155|G156|G167,N052
+pr,Precision platformer,pl,C09,analytical subdivision,Refine a short input sequence through fast retries,G004|G161|G514|G550,
+cin,Cinematic platformer,pl,C09,topic,Account for anticipation and recovery in the animation,G162|G171|G456,
+runner,Runner,pl,C09,topic,Time actions while forward motion continues,G163,
+endless,Endless runner,runner,C09,topic,Survive a sequence without a predetermined finish,,
+mv,Metroidvania,aa,C09,topic,Recall which earlier obstacle a new ability changes,G038|G164|G165|G166|G224|G471|G497|G513|G522|G548|G563,N054|N055|N225
+beat,Beat ’em up,action,C10,topic,Keep a crowd on one side of the player,G006|G076|G077|G147|G175|G177|G186|G187|G188|G210|G458,
+belt,Belt-scrolling brawler,beat,C10,topic,Change lanes to line up enemies for a group attack,G178|G179|G180|G181|G182|G183|G184|G185|G189|G190|G203|G212|G477,
+fight,Fighting,action,C11,topic,Bait a commitment and punish its recovery,G169|G170|G171|G172|G173|G174|G176|G191|G192|G193|G194|G197|G198|G199,
+fight3,3D fighting,fight,C11,analytical subdivision,Step off the attack axis to create a counter,G195|G196|G200,
+arenafight,Arena fighter,fight,C11,topic,Use the arena and objects to change engagement range,,N056
+platformfight,Platform fighter,fight,C11,topic,Convert damage into displacement and deny a return,,N057
+slash,Hack and slash,action,C12,topic,Select a swing that controls space through its recovery,G007|G141|G145|G201|G202|G203|G207|G211|G280|G461|G549|G563,
+horde,Large-scale horde combat,slash,C12,analytical subdivision,Decide which local fight changes a larger battle,G205|G206,
+style,Character action or stylish action,slash,C12,topic,Vary attacks under pressure to preserve a rating,G007|G208|G209|G280,N058
+run,Run and gun,action,C13,topic,Maintain fire while crossing exposed ground,G046|G132|G135|G137|G146|G204|G215|G216|G217|G218|G219|G220|G221|G222|G223|G226|G227|G228|G229|G230|G264|G517|G520,
+top,Top-down shooter,action,C14,topic,Read threats around the avatar rather than just ahead,G215|G216|G217|G218|G221|G233|G235|G240|G241|G243|G244|G245|G246|G247|G519,
+duel,Gun duel,top,C14,analytical subdivision,Anticipate when an opponent must leave cover,G231|G232|G234,
+twin,Twin-stick shooter,top,C14,topic,Separate direction of movement from direction of fire,G236|G237|G238|G246|G515|G519|G521,
+fps,First-person shooter,action,C15,topic,Manage sight lines from a limited viewpoint,G248|G249|G250|G251|G252|G253|G254|G255|G256|G257|G258|G259|G260|G261|G262|G263|G265|G269|G271|G272|G279|G471,N059|N202
+arenaFPS,Arena shooter,fps,C15,analytical subdivision,Time movement to control resources before an encounter,G260,N061
+tps,Third-person shooter,action,C15,topic,Choose when to expose the character from cover,G150|G266|G267|G270|G458|G460|G506,N062|N063|N064|N065|N066
+tactical,Tactical shooter,action,C15,topic,Gather enough information to justify a dangerous entry,G268,N067|N068|N069|N120
+immersive,Immersive simulation,aa,C15,topic,Combine systems to produce an unprescribed solution,G269,N070|N071|N072
+hero,Hero shooter,action,C15,topic,Choose a role that complements the team,,N118
+extraction,Extraction shooter,action,C15,topic,Decide when accumulated loot is worth leaving with,,
+looter,Looter shooter,action,C15,topic,Evaluate rewards against a preferred combat build,,
+boomer,Retro or boomer shooter,fps,C15,topic,Use speed and weapon switching to stay alive,G252,
+royale,Battle royale,action,C15,topic,Reposition before a shrinking safe area forces contact,G270|G293,N119
+rhythm,Rhythm,action,C16,topic,Use a musical pulse to anticipate the next input,G149|G163|G273|G274|G275|G276|G277|G278|G279|G280|G444|G446|G498,N073|N074|N075|N076|N077|N078
+puzzle,Puzzle,,C18,topic,Infer a rule from a state that resists the obvious move,G068|G123|G124|G281|G283|G284|G285|G301|G316|G319|G346|G415|G447|G451|G474|G490|G496|G540|G559,
+push,Block pushing,puzzle,C18,topic,Plan where the player must stand after moving an object,G282|G286|G287|G288|G289|G290|G489,
+puzzlepl,Puzzle platformer,puzzle,C18,topic,Choose a spatial solution and then execute its movement,G291|G455|G476|G478|G490|G491,N079|N080|N081|N214
+fall,Falling blocks,puzzle,C18,topic,Keep future placements possible while clearing the current board,G292|G293|G294|G295|G296|G297|G298|G300,N083
+match,Tile matching,puzzle,C18,topic,Prepare combinations rather than taking the first match,G299|G302|G473|G479|G483,N082
+strategy,Strategy,,C19,topic,Allocate scarce commitments against an opponent’s possible response,G508,
+board,Board game,strategy,C19,topic,Read the future position created by a legal move,G303|G304|G305,N084|N085|N086|N087
+card,Card game,strategy,C19,topic,Sequence a hand around uncertain future draws,G009|G475|G508,N088|N089|N090
+tbs,Turn-based strategy,strategy,C19,topic,Plan an investment across several opponent turns,G306|G308|G310|G311|G314|G316|G320|G327,N091|N092|N096|N097
+fourx,4X,strategy,C19,topic,Convert exploration into long-term economic or territorial advantage,G311|G320,N093|N094|N095
+artillery,Artillery,tbs,C19,topic,Adjust force and trajectory from the last impact,G312,
+tactics,Turn-based tactics,tbs,C19,topic,Use positioning and action order to deny a threat,G245|G307|G313|G314|G315|G316|G317|G318|G319|G384|G523,
+rts,Real-time strategy,strategy,C20,topic,Split attention between production and immediate attack,G322|G323|G324|G325|G332,N098|N099|N100|N101|N102
+rtt,Real-time tactics,strategy,C20,topic,Coordinate a limited force while threats keep moving,G326|G327|G516,N103|N104
+grand,Grand strategy,strategy,C20,topic,Make policy across interdependent political systems,G328,
+tower,Tower defence,strategy,C20,topic,Estimate future traffic before committing defences,G329|G330|G331|G333,N105|N106|N107|N117
+moba,Multiplayer online battle arena,strategy,C20,topic,Trade local progression against shared objectives,,N108|N109|N110|N111|N112
+auto,Auto battler,strategy,C20,topic,Draft and position a team before surrendering direct control,,N113|N114|N115|N116
+god,God game,strategy,C20,topic,Alter conditions to influence agents indirectly,G334|G335|G337,N121|N122|N123
+sim,Simulation,,C21,analytical subdivision,Predict a system’s response to an intervention,G066|G466,
+management,Management simulation,sim,C21,topic,Find the bottleneck before expanding capacity,G309|G314|G338|G339|G340|G342|G343|G350|G356|G374|G464|G465|G508|G516|G530,N124|N126
+econ,Economic simulation,management,C21,analytical subdivision,Price or allocate scarce inputs under changing demand,G309|G350,
+city,City building,management,C21,topic,Read delayed consequences of spatial planning,G342|G345|G346|G351|G358,N127|N128|N129|N130|N131|N132
+park,Park management,management,C21,topic,Balance attraction capacity against visitor flow,G344,N125|N133|N134|N135
+manager,Sports management,management,C21,topic,Develop a roster across many fixtures,G347,
+factory,Factory management,management,C21,topic,Follow a shortage back through a production chain,G348,N136
+farm,Farm management,management,C21,topic,Commit labour and land ahead of a harvest,G349|G367|G529,N137|N138|N139
+life,Life simulation,sim,C22,topic,Change an environment and observe autonomous behaviour,G336|G352|G353|G354|G356,N140|N141|N142|N143
+pet,Virtual pet,life,C22,topic,Establish a care routine through repeated responses,G355|G357,N144|N145
+job,Job simulator,,C23,topic,Perform a procedure accurately enough to satisfy a standard,G359|G360|G361|G362|G363|G364|G365|G366|G458,
+daily,Life simulator,,C24,topic,Choose how to spend an ordinary day as one participant,G349|G367|G368,
+creature,Creature simulator,daily,C24,topic,Learn unfamiliar bodily constraints through everyday tasks,G369,N146
+vehicle,Vehicle simulator,,C25,topic,Predict how a vehicle responds to a sequence of controls,G547,
+flight,Flight simulator,vehicle,C25,topic,Manage altitude and speed together,G370,N147|N148|N149
+air,Air combat,vehicle,C25,topic,Trade energy for a firing angle,G371|G372,N150|N151|N152|N153|N154
+spaceflight,Spacecraft simulation,vehicle,C25,topic,Balance navigation with limited ship resources,G488,N155|N156
+sub,Submarine simulation,vehicle,C25,topic,Trade information gathering against detectability,G467,
+truck,Road transport simulator,vehicle,C25,topic,Deliver a load through terrain and time constraints,G373,N157|N158
+trains,Rail simulator,vehicle,C25,analytical subdivision,Anticipate stopping distances and signals,,
+tabletop,Tabletop role-playing,,C26,topic,Describe an intended action and negotiate its resolution,,N159
+rpg,Role-playing,,C26,topic,Define capabilities through persistent character choices,G269|G560,
+crpg,Computer RPG,rpg,C26,topic,Use party composition to change available solutions,G375|G376|G377|G379|G380|G381|G383|G384|G385|G387|G397,N160|N161
+turnrpg,Turn-based RPG,rpg,C26,analytical subdivision,Spend limited party resources across discrete actions,G379|G386|G388|G389|G406,
+jrpg,Japanese RPG,rpg,C27,topic,Coordinate a designed party across a story arc,G331|G386|G388|G389|G406,N001|N003|N162|N164
+arpg,Action RPG,rpg,C28,topic,Combine character development with execution under pressure,G165|G166|G188|G189|G206|G332|G390|G392|G393|G394|G395|G396|G398|G399|G400|G402|G403|G407|G461,N002|N165|N166|N167|N168|N169|N171|N172|N173|N174|N175|N176
+realrpg,Real-time RPG,rpg,C28,analytical subdivision,Issue character decisions as the encounter advances,G321|G382|G387|G399|G400,
+souls,Soulslike,arpg,C28,topic,Read a commitment window and budget stamina for escape,G396,N170
+mmo,Massively multiplayer online RPG,rpg,C28,topic,Coordinate long-term specialisation with other players,G404,N177|N178|N179
+mud,Multi-user dungeon,rpg,C28,topic,Coordinate actions through a shared textual space,,
+trpg,Tactical RPG,rpg,C28,topic,Trade unit development against immediate positional advantage,G405,N180|N181|N182|N183
+dungeon,Dungeon crawler,rpg,C28,topic,Set a retreat threshold for an uncertain expedition,G321|G375|G376|G377|G378|G379|G381|G382|G385|G394|G397|G399|G509|G510|G511|G512,
+monster,Monster taming,rpg,C28,topic,Recruit and compose a roster with complementary abilities,G406,N163|N184|N185
+adventure,Adventure,,C29,topic,Interpret clues and decide what to try next,G424|G495|G496,
+text,Text adventure or interactive fiction,adventure,C29,topic,Translate a hypothesis into a command or textual choice,G408|G409|G410|G418,N186|N187
+graphic,Graphic adventure,adventure,C29,topic,Read a scene for interactable clues,G411|G416|G419|G420|G421|G422|G423|G425,N188|N189|N190|N191|N192|N193
+click,Point-and-click adventure,graphic,C29,topic,Choose which object or verb should act on a clue,G412|G413|G414|G415|G417|G435|G492|G493,N196|N215
+vn,Visual novel,adventure,C30,topic,Interpret a character before committing to a branch,G424|G427|G428|G429|G446,
+sound,Sound novel,vn,C30,topic,Use sound and prose to anticipate a consequence,G426,
+dating,Dating simulation,vn,C30,topic,Manage attention and dialogue across relationships,G430|G431,N194|N195
+drama,Interactive drama,adventure,C31,topic,Accept a consequence that changes later scenes,G365|G433|G434|G436|G437|G438,N197|N198|N199|N200|N201
+walk,Walking simulator,adventure,C32,topic,Choose where to look and how quickly to discover a story,G439|G440|G441,N203|N204
+narrative,Narrative game,,C32,lens,Express meaning through the act the player performs,G360|G410|G432|G442|G443|G444|G445|G447|G448|G449|G552|G554,
+aa,Action adventure,action,C33,topic,Alternate spatial investigation with embodied risk,G007|G239|G259|G432|G450|G451|G452|G453|G454|G456|G457|G458|G459|G460|G462|G468|G469|G470|G472|G500|G549|G559|G563,N210
+stealth,Stealth,action,C33,topic,Predict what another actor can perceive,G150|G239|G247|G258|G317|G457|G461|G462|G507,N206|N207
+open,Open world,,C33,lens,Set a route and priorities across a continuous space,G031|G034|G272|G395|G398|G402|G407|G458|G461|G466|G469|G544|G555,N007|N205|N208|N209
+casual,Casual puzzle,puzzle,C35,lens,Recognise an immediate opportunity in a short session,G473|G474|G475|G483,
+hidden,Hidden object,puzzle,C35,topic,Filter a dense image for a sought detail,G480,
+physics,Physics puzzle,puzzle,C35,topic,Predict a chain of physical consequences,G481|G482|G484,N212
+detective,Deduction,puzzle,C35,topic,Test an explanation against independent clues,G418|G419|G420|G423|G424|G429|G445|G485|G486|G494|G553|G561,
+automation,Automation puzzle,puzzle,C35,topic,Design a repeatable process under constraints,G348|G487,N213
+knowledge,Knowledge-gated exploration or Metroidbrainia,puzzle,C35,topic,Use a discovery to act on something already accessible,G417|G488|G494|G495|G496|G548|G559,
+horror,Horror,,C36,topic,Interpret incomplete evidence of danger,G266|G464|G499|G500|G501|G502|G507|G557,N219|N220|N221|N222
+survhorror,Survival horror,horror,C36,topic,Decide what to spend to make a later journey safer,G266|G503|G504|G505|G506|G541,N216|N217|N218
+defenseless,Combat-free horror,horror,C36,analytical subdivision,Use concealment and retreat when attack is unavailable,G507,
+rogue,Roguelike,,C37,topic,Adapt a new run to resources and risks drawn this time,G009|G062|G378|G495|G498|G509|G510|G511|G512|G514|G515|G516|G517|G519|G520|G521|G523|G524|G525|G526|G550,N223|N224
+lite,Roguelite,rogue,C37,topic,Turn a lost attempt into a change in future options,G518|G522|G527,
+deck,Deckbuilding roguelike,rogue,C37,topic,Shape the probability of future combinations through selection,G009|G523|G524|G525,
+deckbase,Deckbuilding,card,C37,analytical subdivision,Decide whether adding a card improves later hands,G523,N226
+heaven,Bullet heaven,rogue,C37,topic,Use movement to position automatic attacks and collect upgrades,G526,
+incremental,Incremental,,C38,topic,Choose which upgrade changes the production rate most,G401|G533|G534|G535,
+idle,Idle,incremental,C38,topic,Prepare a system to produce while unattended,G528|G529|G530|G532,
+clicker,Clicker,incremental,C38,topic,Convert repeated manual input into compounding output,G531,N227
+sand,Sandbox,,C39,topic,Invent a goal and test how the available systems interact,G008|G033|G537|G538|G539|G540|G542,
+creation,Game creation system,sand,C39,topic,Build a challenge that another player can understand,G536,N228|N229|N230|N231
+build,Construction,sand,C39,analytical subdivision,Arrange persistent pieces to satisfy a self-selected constraint,G008|G270|G346|G356|G366,N233
+surv,Survival,,C40,topic,Trade present security for future supplies,G008|G537|G542|G543|G544|G545|G546|G547,N234|N235|N236
+craft,Crafting,surv,C40,analytical subdivision,Turn limited ingredients into tools or protection,G008|G537|G543|G544,
+cozy,Cozy,,C41,lens,Build an unhurried routine around care or expression,G349|G359|G367|G368|G463|G551|G552|G553|G554|G555,
+friends,Social hangout co-op or friendslop,multi,C42,topic,Coordinate a simple task whose mishaps create conversation,G558,N237|N238
+social,Social deduction,multi,C42,topic,Compare conflicting claims about unseen actions,G556,N232
+multi,Multiplayer,,C42,lens,Respond to decisions made by other people,G546|G556|G557,
+coop,Cooperative play,multi,C42,lens,Combine asymmetric information or responsibilities,G006|G040|G077|G118|G131|G160|G181|G182|G183|G184|G185|G190|G219|G226|G229|G237|G242|G243|G244|G246|G277|G477|G557|G558,
+team,Team competition,multi,C42,lens,Coordinate against an opposing group,G539,
+casino,Casino,,C43,topic,Choose exposure to uncertain payouts,,
+poker,Poker,casino,C43,topic,Balance hand strength against information and risk,G009,
+blackjack,Blackjack,casino,C43,topic,Choose whether another card is worth the risk of busting,,
+education,Educational,,C43,lens,Apply a learned idea in a new situation,,
+quiz,Quiz and trivia,,C43,topic,Recall information before committing an answer,,N239
+fmv,Full-motion video,,C43,lens,Select or interpret recorded sequences,G561,
+art,Art game,,C43,lens,Use an interaction to examine an idea or feeling,,
+exercise,Exercise,,C43,lens,Convert deliberate physical movement into progress,G560,
+location,Location-based play,,C43,lens,Choose real places to visit as part of play,,
+tidy,"Tidying, sorting or arrange ’em up",puzzle,C43,topic,Infer an organising principle from object relationships,G463|G552|G562,
+word,Word game,puzzle,C37,analytical subdivision,Choose combinations of letters under scoring constraints,G525,N211
+tabletennis,Table tennis,sport,C05,analytical subdivision,Choose a return angle from a short moving contact,G047,
+war,Wargame,strategy,C19,topic,Trade losses against a territorial objective,G306|G307|G308,
+mazeshot,Maze shooter,top,C14,analytical subdivision,Choose a firing lane without trapping the group,G235|G240|G241|G242|G243,
+backfight,Behind-the-back fighter,fight,C11,analytical subdivision,Read a strike moving along the depth axis,G197,
+fence,Fencing,fight,C11,analytical subdivision,Win a narrow line of attack before the opponent changes guard,G198,
+coophorror,Cooperative horror,horror,C36,analytical subdivision,Share dangerous observations before evidence disappears,G557,
+farmlife,Farm life simulator,daily,C35,analytical subdivision,Decide which chores to leave undone to make time for people,G349|G367,
+mini,Minigame,party,C06,analytical subdivision,Learn the local success condition before the rules change again,G331,
+dogfight,Space dogfight,space,C07,analytical subdivision,Turn toward an opponent while carrying momentum,,N044
+timing,Timing game,action,C06,analytical subdivision,Commit before the target reaches the impact point,G058|G064,
+shooter,Shooter,action,C15,analytical subdivision,Place a shot while accounting for exposure and target motion,,
+block,Block puzzle,puzzle,C18,analytical subdivision,Rearrange pieces to satisfy a spatial constraint,G292|G293|G294,
+hangout,Hangout game,multi,C42,lens,Leave enough attention free for conversation,G558,
+colony,Colony management,management,C21,analytical subdivision,Coordinate shared needs when agents choose their own work,G342,
+balloon,Balloon simulator,flight,C25,analytical subdivision,Select an altitude for its direction of travel,G370,
+cardboard,Digital card and board games,strategy,C19,topic,Make a constrained move under familiar tabletop rules,,
+scrolling,Scrolling platformer,pl,C09,analytical subdivision,Prepare for terrain as it comes into view,G002|G135|G136,
+combatpl,Combat platformer,pl,C09,analytical subdivision,Choose when to fight instead of jumping past,G137|G141|G142|G143|G225,
+purepl,Traversal-focused platformer,pl,C09,analytical subdivision,Preserve momentum across changing terrain,G003|G148,
+fixedlane,Tube shooter,shmup,C07,analytical subdivision,Change lanes on a receding surface,G096,
+wrestling,Wrestling,sport,C05,topic,Set up a hold or reversal by reading a commitment,,
+pong,Pong-style game,action,C05,analytical subdivision,Use the point of contact to direct the next rebound,G047,
+traditional,Traditional roguelike,rogue,C37,analytical subdivision,Spend a turn only after considering the next enemy response,G378|G509|G510|G511|G512,
