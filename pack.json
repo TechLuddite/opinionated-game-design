@@ -6,29 +6,37 @@
   "cli_name": "opinionated-game-design-cli",
   "env_prefix": "OPINIONATED_GAME_DESIGN",
   "local_dir_name": "opinionated-game-design",
-  "default_skill": "designs",
-  "description": "Design game mechanics, compare player decisions across genres and plan playtests. Use for prototyping and troubleshooting gameplay.",
+  "default_skill": "craft",
+  "description": "HTML5 Canvas and Three.js game craft, visual art direction, game feel, audio, gamepad safety, genre prototypes, and playtest troubleshooting. Triggers: game, make me a game, mechanics, controls, feel, juice, audio, music, pinball, brawler, beat-em-up, dogfight, flight, shmup, platformer, survivors, voxel, rescue, hitstop, screen shake, gamepad, 3d, visuals, lighting, hud, camera, bugs.",
   "invariants": [
-    "Start with the decision the player will make and the alternatives available.",
+    "Read `craft` once at the start of a build for visual art direction, juice, audio, gamepad safety, and genre craft. Use corpus records as a failure-prevention floor, never a visual ceiling.",
     "Distinguish game references from proposed rules and untested hypotheses.",
     "Keep local playtest observations separate from upstream material."
   ],
   "dispatch": [
     {
-      "task": "Find a prototype by mechanic or game",
-      "command": "{cli} search \"landing\" --source skill"
+      "task": "Read HTML5/Three.js craft, art direction, juice, audio, and safety standards",
+      "command": "{cli} skill craft"
     },
     {
-      "task": "Read a design by ID",
-      "command": "{cli} skill designs B002"
+      "task": "Search mechanics, bug fixes, or genre patterns before writing code",
+      "command": "{cli} search \"<genre or mechanic>\""
     },
     {
-      "task": "Investigate a gameplay symptom",
-      "command": "{cli} search \"jump\" --source corpus"
+      "task": "Search brawler, melee combat, and hitstop/telegraph records",
+      "command": "{cli} search \"brawler hitstop shake\""
     },
     {
-      "task": "Read a troubleshooting record",
-      "command": "{cli} get corpus:forgive-late-takeoff"
+      "task": "Search pinball, flight, shmup, or physics collision safeguards",
+      "command": "{cli} search \"pinball physics flipper\""
+    },
+    {
+      "task": "Check Web Audio and per-frame rendering performance rules",
+      "command": "{cli} search \"audio synth radial gradient\""
+    },
+    {
+      "task": "Investigate a runtime crash, module scope error, or gamepad bug",
+      "command": "{cli} search \"<symptom>\" --source corpus"
     }
   ]
 }
