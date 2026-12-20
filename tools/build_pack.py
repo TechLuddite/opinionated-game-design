@@ -42,6 +42,12 @@ def verify(db, cards, problems, commit):
                                 ("heading:" + c["id"],)).fetchall()
             if len(found) != 1 or c["prototype"] not in found[0][1]:
                 raise ValueError("Missing or duplicate design " + c["id"])
+        for heading in ("Visual Art Direction", "Game Feel and Juice", "Audio and Music",
+                        "HTML5 and Gamepad Safety", "Genre Craft Checklist"):
+            found = con.execute("SELECT heading,body FROM skill_sections_fts WHERE skill_sections_fts MATCH ?",
+                                ('heading:"' + heading + '"',)).fetchall()
+            if len(found) != 1:
+                raise ValueError("Missing or duplicate craft section " + heading)
         for p in problems:
             query = 'title:"' + p["title"].replace('"', '""') + '"'
             hits = con.execute("SELECT slug FROM problems_fts JOIN problems ON problem_id=problems.id "
@@ -59,6 +65,11 @@ def main():
     skill = BUILD / "skills" / "designs"
     skill.mkdir(parents=True, exist_ok=True)
     (skill / "SKILL.md").write_text(render(cards), encoding="utf-8")
+    craft_src = ROOT / "skills" / "craft" / "SKILL.md"
+    if craft_src.exists():
+        craft_dst = BUILD / "skills" / "craft"
+        craft_dst.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(craft_src, craft_dst / "SKILL.md")
     commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     subprocess.run([sys.executable, "-B", engine / "skillpack/render_pack.py",
                     "--pack", ROOT / "pack.json", "--out", BUILD / "pack",
